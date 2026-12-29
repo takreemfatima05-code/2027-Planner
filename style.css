@@ -18,3 +18,7 @@ form.card input,form.card button{width:100%;margin-bottom:10px}
 .row{display:flex;gap:8px;margin:8px 0;align-items:center}.row span,.row input[name]{flex:1}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
 .two .card:first-child{background:var(--pink)}.two .card:last-child{background:var(--sky)}
+button:not(.day):active,
+button:not(.day).on {
+  background: var(--butter);
+}
